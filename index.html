@@ -1054,4 +1054,2116 @@
     });
   </script>
 </body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeux Anniversaire Mon Amour 🎂💖</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts : Polices romantiques et élégantes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tone.js pour les douces mélodies et effets sonores sans fichiers externes -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+  <style>
+    :root {
+      --bg-rose: #fff0f5;
+      --bg-peach: #ffe4e1;
+      --bg-cream: #fffaf0;
+      --accent-pink: #f43f5e;
+      --accent-gold: #d97706;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #fff0f5 0%, #ffe6eb 45%, #fff5eb 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: #4a2c36;
+      user-select: none;
+    }
+
+    .font-handwriting {
+      font-family: 'Dancing Script', cursive;
+    }
+
+    .font-serif-elegant {
+      font-family: 'Lora', serif;
+    }
+
+    /* Arrière-plan de cœurs flottants */
+    .floating-hearts-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .bg-heart {
+      position: absolute;
+      bottom: -40px;
+      opacity: 0;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(0.8) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.45;
+      }
+      85% {
+        opacity: 0.35;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.2) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    /* Animations du petit chat mignon */
+    @keyframes catBreathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes catBlink {
+      0%, 92%, 98%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.08); }
+    }
+
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(12deg); }
+    }
+
+    @keyframes earTwitchLeft {
+      0%, 85%, 100% { transform: rotate(0deg); }
+      90% { transform: rotate(-7deg); }
+      95% { transform: rotate(2deg); }
+    }
+
+    @keyframes earTwitchRight {
+      0%, 70%, 100% { transform: rotate(0deg); }
+      75% { transform: rotate(7deg); }
+      80% { transform: rotate(-2deg); }
+    }
+
+    @keyframes giftPulse {
+      0%, 100% { transform: scale(1) rotate(0deg); filter: drop-shadow(0 6px 12px rgba(244, 63, 94, 0.25)); }
+      25% { transform: scale(1.06) rotate(-2.5deg); filter: drop-shadow(0 10px 18px rgba(244, 63, 94, 0.45)); }
+      50% { transform: scale(1.03) rotate(0deg); }
+      75% { transform: scale(1.06) rotate(2.5deg); filter: drop-shadow(0 10px 18px rgba(244, 63, 94, 0.45)); }
+    }
+
+    @keyframes sparkleTwinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.7); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+
+    .cat-body-group {
+      animation: catBreathe 3.2s ease-in-out infinite;
+    }
+
+    .cat-eye {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: catBlink 4.5s infinite;
+    }
+
+    .cat-tail {
+      transform-origin: 72px 215px;
+      animation: tailWag 2.8s ease-in-out infinite;
+    }
+
+    .cat-ear-left {
+      transform-origin: 95px 85px;
+      animation: earTwitchLeft 5.5s infinite;
+    }
+
+    .cat-ear-right {
+      transform-origin: 185px 85px;
+      animation: earTwitchRight 6.2s infinite;
+    }
+
+    .interactive-gift {
+      transform-origin: 140px 215px;
+      animation: giftPulse 2.4s ease-in-out infinite;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .interactive-gift:hover {
+      animation-play-state: paused;
+      transform: scale(1.1);
+    }
+
+    .interactive-gift:active {
+      transform: scale(0.95);
+    }
+
+    .sparkle-star {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: sparkleTwinkle 2s ease-in-out infinite;
+    }
+
+    /* Papier à lettres texturé */
+    .letter-paper {
+      background-color: #fffdf9;
+      background-image: 
+        radial-gradient(rgba(244, 63, 94, 0.04) 1px, transparent 0),
+        linear-gradient(to bottom, transparent 96%, rgba(226, 203, 211, 0.35) 97%);
+      background-size: 20px 20px, 100% 32px;
+      box-shadow: 0 20px 45px -10px rgba(136, 19, 55, 0.15), 0 0 0 1px rgba(244, 63, 94, 0.12);
+    }
+
+    /* Carte invitation dorée */
+    .golden-ticket {
+      background: linear-gradient(145deg, #ffffff 0%, #fff8f3 100%);
+      border: 2px solid #f3d299;
+      box-shadow: 0 20px 45px -10px rgba(180, 83, 9, 0.15);
+    }
+
+    /* Transitions entre écrans */
+    .screen-section {
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .screen-hidden {
+      opacity: 0;
+      transform: translateY(18px) scale(0.98);
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+      visibility: hidden;
+    }
+
+    .screen-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+      position: relative;
+      visibility: visible;
+    }
+
+    /* Canvas confettis */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+    }
+  </style>
+</head>
+<body class="relative flex flex-col items-center justify-center p-4 sm:p-6">
+
+  <!-- Arrière-plan cœurs flottants -->
+  <div id="floating-hearts" class="floating-hearts-container" aria-hidden="true"></div>
+
+  <!-- Canvas pour l'explosion de confettis et cœurs -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Barre supérieure discrète : Son & Personnalisation -->
+  <header class="fixed top-3 right-3 left-3 z-40 flex items-center justify-between max-w-2xl mx-auto pointer-events-none">
+    <div class="pointer-events-auto flex items-center gap-2">
+      <button id="btn-open-customize" type="button"
+        class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-rose-200/80 text-rose-700 text-xs font-semibold shadow-sm hover:bg-white hover:shadow transition active:scale-95"
+        title="Personnaliser le prénom, la lettre ou le restaurant avant d'envoyer le lien">
+        <span>✏️</span>
+        <span>Personnaliser</span>
+      </button>
+
+      <div id="visit-counter-badge"
+        class="flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-rose-200/70 text-rose-700/80 text-xs font-semibold shadow-sm"
+        title="Compteur anonyme de clics sur le lien (aucune donnée personnelle collectée)">
+        <span>👁️</span>
+        <span>Vues :</span>
+        <span id="visit-count-value">...</span>
+      </div>
+    </div>
+
+    <button id="btn-toggle-sound" type="button"
+      class="pointer-events-auto flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-rose-200/80 text-rose-700 text-xs font-semibold shadow-sm hover:bg-white hover:shadow transition active:scale-95"
+      aria-label="Activer ou couper les effets sonores">
+      <span id="sound-icon">🔈</span>
+      <span id="sound-label">Son activé</span>
+    </button>
+  </header>
+
+  <!-- CONTENEUR PRINCIPAL -->
+  <main class="relative z-10 w-full max-w-xl mx-auto my-auto pt-10 pb-6">
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 1 : ÉCRAN D'ACCUEIL AVEC LE PETIT CHAT ET LE CADEAU -->
+    <!-- ========================================================= -->
+    <section id="step-1" class="screen-section screen-visible flex flex-col items-center text-center">
+      
+      <!-- Bulle de dialogue romantique -->
+      <div class="relative bg-white/90 backdrop-blur-md border border-rose-200 rounded-3xl px-6 py-4 shadow-lg shadow-rose-200/40 mb-3 max-w-md mx-auto">
+        <span class="inline-block text-xs uppercase tracking-widest text-rose-400 font-bold mb-1">Une journée très spéciale ✨</span>
+        <h1 class="font-handwriting text-3xl sm:text-4xl text-rose-600 font-bold leading-tight">
+          Joyeux Anniversaire <span id="display-recipient-hero">mon amour</span> ! 🎂💖
+        </h1>
+        <p class="text-sm sm:text-base text-rose-900/80 mt-2 font-medium">
+          J’ai apporté quelque chose de très spécial rien que pour toi…
+        </p>
+        <!-- Petite flèche de la bulle vers le chat -->
+        <div class="w-4 h-4 bg-white border-r border-b border-rose-200 rotate-45 mx-auto -mb-6 mt-2"></div>
+      </div>
+
+      <!-- Illustration SVG animée : Petit chat mignon tenant une boîte cadeau -->
+      <div class="relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center my-1">
+        <svg viewBox="0 0 280 280" class="w-full h-full overflow-visible" role="img" aria-label="Petit chat mignon tenant un cadeau">
+          <defs>
+            <radialGradient id="catFur" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#fffdfb"/>
+              <stop offset="100%" stop-color="#f7e6dc"/>
+            </radialGradient>
+            <linearGradient id="giftBoxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fb7185"/>
+              <stop offset="100%" stop-color="#e11d48"/>
+            </linearGradient>
+            <linearGradient id="giftLidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fda4af"/>
+              <stop offset="100%" stop-color="#f43f5e"/>
+            </linearGradient>
+            <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fde047"/>
+              <stop offset="100%" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Ombre douce au sol -->
+          <ellipse cx="140" cy="258" rx="75" ry="12" fill="rgba(190, 24, 93, 0.12)" />
+
+          <!-- Queue du chat qui remue -->
+          <path class="cat-tail" d="M 85 220 C 35 215, 25 165, 52 150 C 65 143, 72 158, 60 168 C 46 178, 56 202, 88 206 Z"
+                fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" stroke-linecap="round" />
+
+          <!-- Groupe corps & tête du chat -->
+          <g class="cat-body-group">
+            <!-- Corps assis -->
+            <path d="M 82 238 C 78 180, 95 148, 140 148 C 185 148, 202 180, 198 238 C 198 250, 180 255, 140 255 C 100 255, 82 250, 82 238 Z"
+                  fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" />
+
+            <!-- Petit collier rose avec pendentif cœur -->
+            <path d="M 105 152 Q 140 166 175 152" fill="none" stroke="#f43f5e" stroke-width="5" stroke-linecap="round" />
+            <path d="M 140 168 C 136 162, 129 164, 132 170 C 135 174, 140 178, 140 178 C 140 178, 145 174, 148 170 C 151 164, 144 162, 140 168 Z"
+                  fill="#fbbf24" />
+
+            <!-- Oreille gauche -->
+            <g class="cat-ear-left">
+              <path d="M 86 96 L 74 42 C 73 37, 79 35, 83 38 L 118 68 Z"
+                    fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M 90 88 L 82 50 L 110 71 Z" fill="#fbcfe8" />
+            </g>
+
+            <!-- Oreille droite -->
+            <g class="cat-ear-right">
+              <path d="M 194 96 L 206 42 C 207 37, 201 35, 197 38 L 162 68 Z"
+                    fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M 190 88 L 198 50 L 170 71 Z" fill="#fbcfe8" />
+            </g>
+
+            <!-- Tête ronde et dodue -->
+            <ellipse cx="140" cy="108" rx="64" ry="52" fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" />
+
+            <!-- Petites taches douces sur le front -->
+            <path d="M 132 58 L 132 68 M 140 56 L 140 70 M 148 58 L 148 68" stroke="#ebd1c3" stroke-width="3" stroke-linecap="round" />
+
+            <!-- Yeux expressifs qui clignent -->
+            <g class="cat-eye">
+              <ellipse cx="114" cy="105" rx="8.5" ry="10.5" fill="#3b232a" />
+              <circle cx="111" cy="101" r="3.2" fill="#ffffff" />
+              <circle cx="117" cy="108" r="1.4" fill="#ffffff" />
+            </g>
+            <g class="cat-eye">
+              <ellipse cx="166" cy="105" rx="8.5" ry="10.5" fill="#3b232a" />
+              <circle cx="163" cy="101" r="3.2" fill="#ffffff" />
+              <circle cx="169" cy="108" r="1.4" fill="#ffffff" />
+            </g>
+
+            <!-- Joues roses -->
+            <ellipse cx="97" cy="118" rx="9" ry="5.5" fill="#fda4af" opacity="0.65" />
+            <ellipse cx="183" cy="118" rx="9" ry="5.5" fill="#fda4af" opacity="0.65" />
+
+            <!-- Petit nez rose et sourire mignon -->
+            <path d="M 136 115 Q 140 113 144 115 Q 142 120 140 120 Q 138 120 136 115 Z" fill="#fb7185" />
+            <path d="M 130 123 Q 135 128 140 122 Q 145 128 150 123" fill="none" stroke="#5c3a44" stroke-width="2.2" stroke-linecap="round" />
+
+            <!-- Moustaches -->
+            <g stroke="#d6b8aa" stroke-width="1.8" stroke-linecap="round">
+              <line x1="65" y1="108" x2="86" y2="111" />
+              <line x1="63" y1="118" x2="85" y2="117" />
+              <line x1="194" y1="111" x2="215" y2="108" />
+              <line x1="195" y1="117" x2="217" y2="118" />
+            </g>
+
+            <!-- Pattes arrière -->
+            <ellipse cx="102" cy="248" rx="18" ry="10" fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.2" />
+            <ellipse cx="178" cy="248" rx="18" ry="10" fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.2" />
+          </g>
+
+          <!-- BOÎTE CADEAU INTERACTIVE ENTRE SES PATTES -->
+          <g id="gift-box-trigger" class="interactive-gift" role="button" tabindex="0" aria-label="Ouvrir la boîte cadeau">
+            <!-- Halo lumineux subtil derrière le cadeau -->
+            <circle cx="140" cy="212" r="46" fill="rgba(251, 113, 133, 0.16)" />
+
+            <!-- Corps de la boîte -->
+            <rect x="103" y="192" width="74" height="54" rx="8" fill="url(#giftBoxGrad)" stroke="#be123c" stroke-width="2" />
+            <!-- Ruban vertical boîte -->
+            <rect x="133" y="192" width="14" height="54" fill="url(#ribbonGrad)" />
+
+            <!-- Couvercle de la boîte -->
+            <rect x="98" y="179" width="84" height="17" rx="5" fill="url(#giftLidGrad)" stroke="#be123c" stroke-width="2" />
+            <!-- Ruban vertical couvercle -->
+            <rect x="133" y="179" width="14" height="17" fill="url(#ribbonGrad)" />
+
+            <!-- Nœud papillon doré sur le dessus -->
+            <path d="M 140 179 C 124 162, 110 172, 122 179 Z" fill="url(#ribbonGrad)" stroke="#d97706" stroke-width="1.5" />
+            <path d="M 140 179 C 156 162, 170 172, 158 179 Z" fill="url(#ribbonGrad)" stroke="#d97706" stroke-width="1.5" />
+            <circle cx="140" cy="178" r="5" fill="#fbbf24" stroke="#d97706" stroke-width="1.5" />
+
+            <!-- Étincelles autour du cadeau -->
+            <path class="sparkle-star" d="M 86 172 L 89 179 L 96 182 L 89 185 L 86 192 L 83 185 L 76 182 L 83 179 Z" fill="#fbbf24" />
+            <path class="sparkle-star" style="animation-delay: 0.7s;" d="M 194 168 L 196 174 L 202 176 L 196 178 L 194 184 L 192 178 L 186 176 L 192 174 Z" fill="#fbbf24" />
+            <path class="sparkle-star" style="animation-delay: 1.3s;" d="M 140 144 L 142 149 L 147 151 L 142 153 L 140 158 L 138 153 L 133 151 L 138 149 Z" fill="#f43f5e" />
+
+            <!-- Pattes avant du chat tenant délicatement les côtés du cadeau -->
+            <ellipse cx="97" cy="214" rx="13" ry="10" transform="rotate(-15 97 214)" fill="#fffdfb" stroke="#e5c8ba" stroke-width="2.2" />
+            <ellipse cx="183" cy="214" rx="13" ry="10" transform="rotate(15 183 214)" fill="#fffdfb" stroke="#e5c8ba" stroke-width="2.2" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Bouton d'appel à l'action clair et accessible sur mobile -->
+      <button id="btn-open-gift" type="button"
+        class="mt-2 group relative inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-bold text-base sm:text-lg shadow-lg shadow-rose-400/40 hover:from-rose-600 hover:to-pink-600 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all">
+        <span class="text-xl group-hover:scale-125 transition-transform">🎁</span>
+        <span>Appuie sur le cadeau que je tiens pour toi...</span>
+      </button>
+      <p class="text-xs text-rose-700/60 mt-2.5">Touche la boîte cadeau ou le bouton ci-dessus ✨</p>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 2 : LE CHOIX ENTRE LES DEUX SURPRISES               -->
+    <!-- ========================================================= -->
+    <section id="step-2" class="screen-section screen-hidden flex flex-col items-center text-center">
+      <div class="mb-6">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-rose-100 text-rose-600 text-xs font-bold tracking-wide uppercase mb-2">
+          Surprise débloquée 🎉
+        </span>
+        <h2 class="font-handwriting text-4xl sm:text-5xl text-rose-600 font-bold">
+          Deux surprises t’attendent…
+        </h2>
+        <p class="text-sm sm:text-base text-rose-900/75 mt-2 max-w-md mx-auto">
+          Choisis la case que tu veux ouvrir en premier (ne t’inquiète pas, tu pourras découvrir les deux !) 💕
+        </p>
+      </div>
+
+      <!-- Grille des 2 cases interactives -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 w-full">
+        
+        <!-- CASE 1 : Une lettre d'amour -->
+        <button id="choice-letter" type="button"
+          class="group relative flex flex-col items-center justify-between p-6 sm:p-7 rounded-3xl bg-white/95 backdrop-blur-md border-2 border-rose-200 hover:border-rose-400 shadow-xl shadow-rose-200/40 hover:shadow-2xl hover:-translate-y-1.5 transition-all text-center">
+          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-rose-100 to-pink-200 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-inner">
+            <!-- Icône enveloppe élégante SVG -->
+            <svg viewBox="0 0 64 64" class="w-11 h-11">
+              <rect x="6" y="14" width="52" height="36" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5"/>
+              <path d="M 8 17 L 32 35 L 56 17" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 32 30 C 29 26, 23 27, 25 32 C 27 36, 32 39, 32 39 C 32 39, 37 36, 39 32 C 41 27, 35 26, 32 30 Z" fill="#f43f5e"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Surprise N°1</span>
+            <h3 class="font-handwriting text-3xl text-rose-700 font-bold mt-0.5">Une lettre d'amour 💌</h3>
+            <p class="text-xs sm:text-sm text-rose-900/70 mt-2">
+              Quelques mots doux écrits avec tout mon cœur rien que pour toi.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-rose-600 bg-rose-50 px-4 py-2 rounded-full group-hover:bg-rose-500 group-hover:text-white transition-colors">
+            Lire la lettre <span>→</span>
+          </span>
+        </button>
+
+        <!-- CASE 2 : Une surprise gourmande -->
+        <button id="choice-dinner" type="button"
+          class="group relative flex flex-col items-center justify-between p-6 sm:p-7 rounded-3xl bg-white/95 backdrop-blur-md border-2 border-amber-200 hover:border-amber-400 shadow-xl shadow-amber-200/40 hover:shadow-2xl hover:-translate-y-1.5 transition-all text-center">
+          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-100 to-orange-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-inner">
+            <!-- Icône cloche de service gastronomique SVG -->
+            <svg viewBox="0 0 64 64" class="w-11 h-11">
+              <circle cx="32" cy="14" r="3.5" fill="#d97706"/>
+              <path d="M 12 42 C 12 27, 21 18, 32 18 C 43 18, 52 27, 52 42 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+              <path d="M 20 35 C 21 28, 25 24, 30 23" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <rect x="7" y="42" width="50" height="5" rx="2.5" fill="#f59e0b"/>
+              <path d="M 48 12 L 50 16 L 54 18 L 50 20 L 48 24 L 46 20 L 42 18 L 46 16 Z" fill="#f43f5e"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-500">Surprise N°2</span>
+            <h3 class="font-handwriting text-3xl text-amber-800 font-bold mt-0.5">Une surprise gourmande 🍽️✨</h3>
+            <p class="text-xs sm:text-sm text-amber-950/70 mt-2">
+              Une invitation spéciale pour célébrer ton anniversaire en amoureux.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 bg-amber-50 px-4 py-2 rounded-full group-hover:bg-amber-500 group-hover:text-white transition-colors">
+            Découvrir l'invitation <span>→</span>
+          </span>
+        </button>
+
+      </div>
+
+      <button id="btn-back-to-cat" type="button"
+        class="mt-7 text-xs font-semibold text-rose-500 hover:text-rose-700 underline underline-offset-4 transition">
+        ← Revoir le petit chat
+      </button>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 3A : LA LETTRE D'AMOUR ROMANTIQUE                   -->
+    <!-- ========================================================= -->
+    <section id="step-letter" class="screen-section screen-hidden w-full">
+      <div class="letter-paper rounded-3xl p-6 sm:p-10 relative">
+        <!-- Petit cachet de cire décoratif en haut à droite -->
+        <div class="absolute -top-4 right-6 w-12 h-12 rounded-full bg-gradient-to-br from-rose-500 to-red-700 shadow-md flex items-center justify-center text-white text-lg border-2 border-rose-300" aria-hidden="true">
+          ❤️
+        </div>
+
+        <div class="text-center border-b border-rose-200/70 pb-4 mb-6">
+          <p class="text-xs uppercase tracking-widest text-rose-400 font-semibold">Pour toi, en ce jour merveilleux</p>
+          <h2 class="font-handwriting text-3xl sm:text-4xl text-rose-600 font-bold mt-1">
+            Mon amour <span id="display-letter-name">chérie</span>,
+          </h2>
+        </div>
+
+        <div id="display-letter-body" class="font-serif-elegant text-sm sm:text-base text-rose-950/90 leading-relaxed space-y-4">
+          <p>
+            En ce jour si spécial, je voulais prendre un moment rien que pour toi, pour te dire à quel point ta présence illumine chacune de mes journées. Depuis que tu es entrée dans ma vie, chaque instant ordinaire est devenu un souvenir précieux.
+          </p>
+          <p>
+            J’admire ton sourire, ta douceur, ton rire communicatif et cette façon unique que tu as de rendre le monde plus beau autour de toi. Tu es mon refuge, ma complice et ma plus belle histoire.
+          </p>
+          <p>
+            Je te souhaite un merveilleux anniversaire rempli de bonheur, de rêves réalisés et d’amour infini. Merci d’être la femme extraordinaire que tu es.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-rose-200/60 flex flex-col items-end text-right">
+          <p class="font-handwriting text-2xl sm:text-3xl text-rose-600 font-bold">
+            Je t’aime plus que tout 💖
+          </p>
+          <p id="display-sender-name" class="font-serif-elegant italic text-sm text-rose-800/80 mt-1">
+            Ton amoureux
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation vers l'autre surprise -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <button type="button" data-goto="step-2"
+          class="px-5 py-2.5 rounded-full bg-white/90 border border-rose-200 text-rose-700 text-sm font-semibold shadow-sm hover:bg-white transition active:scale-95">
+          ← Retour aux deux surprises
+        </button>
+        <button type="button" data-goto="step-dinner"
+          class="px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-sm font-semibold shadow-md hover:from-amber-600 hover:to-orange-600 transition active:scale-95">
+          Voir la 2ᵉ surprise 🍽️✨
+        </button>
+      </div>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 3B : LA SURPRISE GOURMANDE (INVITATION RESTO)       -->
+    <!-- ========================================================= -->
+    <section id="step-dinner" class="screen-section screen-hidden w-full">
+      <div class="golden-ticket rounded-3xl p-6 sm:p-9 relative overflow-hidden text-center">
+        <!-- Coins décoratifs -->
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-100/80 border border-amber-300 text-amber-800 text-xs font-bold uppercase tracking-widest mb-3">
+          <span>✨ Invitation VIP ✨</span>
+        </div>
+
+        <h2 class="font-handwriting text-4xl sm:text-5xl text-amber-800 font-bold">
+          Bon pour un Dîner en Amoureux
+        </h2>
+        <p class="font-serif-elegant italic text-sm sm:text-base text-amber-900/75 mt-2">
+          Parce qu’une princesse mérite d’être célébrée comme il se doit…
+        </p>
+
+        <!-- Encadré des détails de l'invitation -->
+        <div class="my-6 bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 text-left space-y-3.5">
+          <div class="flex items-start gap-3">
+            <span class="text-xl mt-0.5">📍</span>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-700/80">Lieu du rendez-vous</p>
+              <p id="display-resto-place" class="font-serif-elegant font-semibold text-amber-950 text-sm sm:text-base">
+                Le restaurant de ton choix (je m’occupe de tout !)
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 border-t border-amber-200/60 pt-3">
+            <span class="text-xl mt-0.5">🕯️</span>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-700/80">Date & Heure</p>
+              <p id="display-resto-date" class="font-serif-elegant font-semibold text-amber-950 text-sm sm:text-base">
+                Ce soir / Dès que tu es prête
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 border-t border-amber-200/60 pt-3">
+            <span class="text-xl mt-0.5">👗</span>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-700/80">Dress Code</p>
+              <p id="display-resto-dress" class="font-serif-elegant font-semibold text-amber-950 text-sm sm:text-base">
+                Toi, tout simplement magnifique ✨
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bouton d'acceptation interactif -->
+        <div id="rsvp-action-zone">
+          <button id="btn-accept-dinner" type="button"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 text-white font-bold text-base shadow-lg shadow-rose-300/50 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all">
+            J’accepte l’invitation avec plaisir ! 💖
+          </button>
+        </div>
+
+        <!-- Message de confirmation festif (affiché après clic) -->
+        <div id="rsvp-confirmed-box" class="hidden mt-4 p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-800 animate-fade-in">
+          <p class="font-handwriting text-3xl text-rose-600 font-bold">
+            C’est officiel, j’ai hâte ! 🥂💕
+          </p>
+          <p class="text-xs sm:text-sm mt-1">
+            Envoie-moi vite un petit message ou une capture d’écran pour me dire quel restaurant te fait envie !
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation vers l'autre surprise -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <button type="button" data-goto="step-2"
+          class="px-5 py-2.5 rounded-full bg-white/90 border border-rose-200 text-rose-700 text-sm font-semibold shadow-sm hover:bg-white transition active:scale-95">
+          ← Retour aux deux surprises
+        </button>
+        <button type="button" data-goto="step-letter"
+          class="px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white text-sm font-semibold shadow-md hover:from-rose-600 hover:to-pink-600 transition active:scale-95">
+          Lire la lettre d'amour 💌
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========================================================= -->
+  <!-- MODALE DE PERSONNALISATION (POUR ADAPTER LE TEXTE & LIEN) -->
+  <!-- ========================================================= -->
+  <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-rose-950/40 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl border border-rose-100">
+      <div class="flex items-center justify-between border-b border-rose-100 pb-3 mb-4">
+        <h3 class="font-handwriting text-3xl text-rose-600 font-bold">Personnaliser ta surprise ✨</h3>
+        <button id="btn-close-customize" type="button" class="w-8 h-8 rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 flex items-center justify-center font-bold">
+          ✕
+        </button>
+      </div>
+
+      <p class="text-xs text-rose-900/70 mb-4">
+        Modifie les informations ci-dessous, puis clique sur <strong>« Copier le lien personnalisé »</strong> pour lui envoyer directement sur WhatsApp, Instagram ou SMS !
+      </p>
+
+      <div class="space-y-3 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-rose-800 mb-1">Son petit nom / Prénom</label>
+            <input id="input-recipient" type="text" class="w-full px-3 py-2 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500" placeholder="mon amour">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-rose-800 mb-1">Ta signature</label>
+            <input id="input-sender" type="text" class="w-full px-3 py-2 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500" placeholder="Ton amoureux">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-rose-800 mb-1">Texte de la lettre d'amour</label>
+          <textarea id="input-letter" rows="4" class="w-full px-3 py-2 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-xs leading-relaxed"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-amber-800 mb-1">Restaurant proposé</label>
+          <input id="input-place" type="text" class="w-full px-3 py-2 rounded-xl border border-amber-200 focus:outline-none focus:border-amber-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-amber-800 mb-1">Date & Heure</label>
+            <input id="input-date" type="text" class="w-full px-3 py-2 rounded-xl border border-amber-200 focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-amber-800 mb-1">Dress Code</label>
+            <input id="input-dress" type="text" class="w-full px-3 py-2 rounded-xl border border-amber-200 focus:outline-none focus:border-amber-500">
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone de feedback de copie -->
+      <div id="copy-feedback" class="hidden mt-3 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold text-center">
+        ✅ Lien personnalisé copié ! Tu peux maintenant le coller et lui envoyer.
+      </div>
+
+      <p class="mt-3 text-[11px] text-rose-800/60 leading-snug">
+        💡 <strong>Compteur anonyme :</strong> Le badge « Vues » en haut compte simplement les ouvertures du lien sans enregistrer d'informations personnelles. Pour repartir de zéro plus tard, tu peux changer la clé du compteur dans le code.
+      </p>
+
+      <div class="mt-4 flex flex-col sm:flex-row gap-2.5">
+        <button id="btn-copy-share-link" type="button"
+          class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 text-white font-bold text-xs sm:text-sm shadow hover:from-rose-600 hover:to-pink-600 transition">
+          🔗 Copier le lien personnalisé
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SCRIPT INTERACTIF : ANIMATIONS, CONFETTIS, SONS & ÉTATS   -->
+  <!-- ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // --- 1. GESTION DES DONNÉES ET PARAMÈTRES D'URL ---
+      const defaultData = {
+        recipient: 'mon amour',
+        sender: 'Ton amoureux',
+        letter: "En ce jour si spécial, je voulais prendre un moment rien que pour toi, pour te dire à quel point ta présence illumine chacune de mes journées. Depuis que tu es entrée dans ma vie, chaque instant ordinaire est devenu un souvenir précieux.\n\nJ’admire ton sourire, ta douceur, ton rire communicatif et cette façon unique que tu as de rendre le monde plus beau autour de toi. Tu es mon refuge, ma complice et ma plus belle histoire.\n\nJe te souhaite un merveilleux anniversaire rempli de bonheur, de rêves réalisés et d’amour infini. Merci d’être la femme extraordinaire que tu es.",
+        place: 'Le restaurant de ton choix (je m’occupe de tout !)',
+        date: 'Ce soir / Dès que tu es prête',
+        dress: 'Toi, tout simplement magnifique ✨'
+      };
+
+      // Lecture éventuelle des paramètres personnalisés passés dans l'URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const currentData = {
+        recipient: urlParams.get('to') || defaultData.recipient,
+        sender: urlParams.get('from') || defaultData.sender,
+        letter: urlParams.get('msg') || defaultData.letter,
+        place: urlParams.get('place') || defaultData.place,
+        date: urlParams.get('date') || defaultData.date,
+        dress: urlParams.get('dress') || defaultData.dress
+      };
+
+      function renderData() {
+        document.getElementById('display-recipient-hero').textContent = currentData.recipient;
+        document.getElementById('display-letter-name').textContent = currentData.recipient;
+        document.getElementById('display-sender-name').textContent = currentData.sender;
+        document.getElementById('display-resto-place').textContent = currentData.place;
+        document.getElementById('display-resto-date').textContent = currentData.date;
+        document.getElementById('display-resto-dress').textContent = currentData.dress;
+
+        // Formatage des paragraphes de la lettre en toute sécurité
+        const letterContainer = document.getElementById('display-letter-body');
+        letterContainer.innerHTML = '';
+        const paragraphs = currentData.letter.split(/\n+/).filter(p => p.trim() !== '');
+        paragraphs.forEach(text => {
+          const p = document.createElement('p');
+          p.textContent = text;
+          letterContainer.appendChild(p);
+        });
+      }
+
+      renderData();
+
+      // --- 1B. COMPTEUR DE VISITES ANONYME (SANS DONNÉES PERSONNELLES) ---
+      const visitCountEl = document.getElementById('visit-count-value');
+      const counterKey = 'anniv_surprise_link_visits_v1';
+      const localStorageKey = 'anniv_surprise_local_visits_v1';
+
+      function updateLocalFallbackCount() {
+        try {
+          const currentLocal = parseInt(localStorage.getItem(localStorageKey) || '0', 10) + 1;
+          localStorage.setItem(localStorageKey, String(currentLocal));
+          visitCountEl.textContent = String(currentLocal);
+        } catch (e) {
+          visitCountEl.textContent = '1';
+        }
+      }
+
+      async function incrementAnonymousVisitCounter() {
+        try {
+          const response = await fetch(`https://countapi.mileshilliard.com/api/v1/hit/${encodeURIComponent(counterKey)}`, {
+            method: 'GET',
+            cache: 'no-store'
+          });
+          if (!response.ok) {
+            throw new Error('Réponse compteur invalide');
+          }
+          const data = await response.json();
+          if (typeof data.value === 'number') {
+            visitCountEl.textContent = String(data.value);
+          } else {
+            updateLocalFallbackCount();
+          }
+        } catch (e) {
+          // Secours local si hors ligne ou requête bloquée
+          updateLocalFallbackCount();
+        }
+      }
+
+      incrementAnonymousVisitCounter();
+
+      // --- 2. GÉNÉRATION DES CŒURS FLOTTANTS EN ARRIÈRE-PLAN ---
+      const heartsContainer = document.getElementById('floating-hearts');
+      const heartSymbols = ['💖', '💕', '💗', '🌸', '✨', '🤍'];
+
+      function createFloatingHearts() {
+        const count = window.innerWidth < 600 ? 14 : 22;
+        for (let i = 0; i < count; i++) {
+          const span = document.createElement('span');
+          span.className = 'bg-heart';
+          span.textContent = heartSymbols[i % heartSymbols.length];
+          span.style.left = Math.random() * 100 + 'vw';
+          span.style.fontSize = (14 + Math.random() * 16) + 'px';
+          span.style.animationDuration = (9 + Math.random() * 10) + 's';
+          span.style.animationDelay = (-Math.random() * 15) + 's';
+          heartsContainer.appendChild(span);
+        }
+      }
+      createFloatingHearts();
+
+      // --- 3. EFFETS SONORES DOUX AVEC TONE.JS ---
+      let soundEnabled = true;
+      let synth = null;
+
+      function initAudio() {
+        if (!synth && typeof Tone !== 'undefined') {
+          synth = new Tone.PolySynth(Tone.Synth, {
+            oscillator: { type: 'sine' },
+            envelope: { attack: 0.02, decay: 0.2, sustain: 0.1, release: 0.8 }
+          }).toDestination();
+          synth.volume.value = -10;
+        }
+      }
+
+      async function playChime(notes = ['C5', 'E5', 'G5', 'B5']) {
+        if (!soundEnabled || typeof Tone === 'undefined') return;
+        try {
+          await Tone.start();
+          initAudio();
+          const now = Tone.now();
+          notes.forEach((note, index) => {
+            synth.triggerAttackRelease(note, '8n', now + index * 0.09);
+          });
+        } catch (e) {
+          // Ignorer silencieusement si le navigateur bloque l'audio
+        }
+      }
+
+      const btnToggleSound = document.getElementById('btn-toggle-sound');
+      btnToggleSound.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        document.getElementById('sound-icon').textContent = soundEnabled ? '🔈' : '🔇';
+        document.getElementById('sound-label').textContent = soundEnabled ? 'Son activé' : 'Son coupé';
+        if (soundEnabled) playChime(['E5', 'G5']);
+      });
+
+      // --- 4. SYSTÈME DE CONFETTIS & CŒURS SUR CANVAS ---
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let animationFrameId = null;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      function launchConfetti(mode = 'celebration') {
+        const colors = ['#f43f5e', '#fb7185', '#fbbf24', '#f59e0b', '#ec4899', '#fda4af'];
+        const count = mode === 'hearts' ? 65 : 110;
+        const originX = canvas.width / 2;
+        const originY = canvas.height * 0.45;
+
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 3 + Math.random() * 9;
+          particles.push({
+            x: originX + (Math.random() - 0.5) * 80,
+            y: originY + (Math.random() - 0.5) * 40,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 4,
+            size: 6 + Math.random() * 8,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            rotation: Math.random() * 360,
+            vRot: (Math.random() - 0.5) * 10,
+            isHeart: mode === 'hearts' ? true : Math.random() > 0.45,
+            alpha: 1
+          });
+        }
+
+        if (!animationFrameId) {
+          animateConfetti();
+        }
+      }
+
+      function drawHeartShape(x, y, size, color, rotation, alpha) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate((rotation * Math.PI) / 180);
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        const topCurveHeight = size * 0.3;
+        ctx.moveTo(0, topCurveHeight);
+        ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+        ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.3, 0, size);
+        ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.3, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+        ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function animateConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.22; // gravité douce
+          p.vx *= 0.99;
+          p.rotation += p.vRot;
+          p.alpha -= 0.011;
+
+          if (p.alpha > 0) {
+            if (p.isHeart) {
+              drawHeartShape(p.x, p.y, p.size * 1.4, p.color, p.rotation, p.alpha);
+            } else {
+              ctx.save();
+              ctx.translate(p.x, p.y);
+              ctx.rotate((p.rotation * Math.PI) / 180);
+              ctx.globalAlpha = p.alpha;
+              ctx.fillStyle = p.color;
+              ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+              ctx.restore();
+            }
+          }
+        });
+
+        particles = particles.filter(p => p.alpha > 0);
+        if (particles.length > 0) {
+          animationFrameId = requestAnimationFrame(animateConfetti);
+        } else {
+          animationFrameId = null;
+        }
+      }
+
+      // --- 5. NAVIGATION ENTRE LES ÉTAPES ---
+      const screens = ['step-1', 'step-2', 'step-letter', 'step-dinner'];
+
+      function showScreen(targetId) {
+        screens.forEach(id => {
+          const el = document.getElementById(id);
+          if (id === targetId) {
+            el.classList.remove('screen-hidden');
+            el.classList.add('screen-visible');
+          } else {
+            el.classList.remove('screen-visible');
+            el.classList.add('screen-hidden');
+          }
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Ouverture du cadeau (clic sur le cadeau SVG ou sur le bouton)
+      function handleOpenGift() {
+        playChime(['C5', 'E5', 'G5', 'C6']);
+        launchConfetti('celebration');
+        setTimeout(() => {
+          showScreen('step-2');
+        }, 280);
+      }
+
+      const giftTrigger = document.getElementById('gift-box-trigger');
+      giftTrigger.addEventListener('click', handleOpenGift);
+      giftTrigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleOpenGift();
+        }
+      });
+      document.getElementById('btn-open-gift').addEventListener('click', handleOpenGift);
+
+      // Choix Case 1 : Lettre
+      document.getElementById('choice-letter').addEventListener('click', () => {
+        playChime(['E5', 'G5', 'B5']);
+        showScreen('step-letter');
+      });
+
+      // Choix Case 2 : Restaurant
+      document.getElementById('choice-dinner').addEventListener('click', () => {
+        playChime(['F5', 'A5', 'C6']);
+        showScreen('step-dinner');
+      });
+
+      // Bouton retour au chat
+      document.getElementById('btn-back-to-cat').addEventListener('click', () => {
+        showScreen('step-1');
+      });
+
+      // Boutons de navigation génériques
+      document.querySelectorAll('[data-goto]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          playChime(['G5', 'B5']);
+          showScreen(btn.getAttribute('data-goto'));
+        });
+      });
+
+      // Bouton d'acceptation de l'invitation au restaurant
+      document.getElementById('btn-accept-dinner').addEventListener('click', () => {
+        playChime(['C5', 'E5', 'G5', 'B5', 'C6']);
+        launchConfetti('hearts');
+        document.getElementById('rsvp-action-zone').classList.add('hidden');
+        document.getElementById('rsvp-confirmed-box').classList.remove('hidden');
+      });
+
+      // --- 6. MODALE DE PERSONNALISATION & PARTAGE DE LIEN ---
+      const modal = document.getElementById('customize-modal');
+      const inputRecipient = document.getElementById('input-recipient');
+      const inputSender = document.getElementById('input-sender');
+      const inputLetter = document.getElementById('input-letter');
+      const inputPlace = document.getElementById('input-place');
+      const inputDate = document.getElementById('input-date');
+      const inputDress = document.getElementById('input-dress');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      document.getElementById('btn-open-customize').addEventListener('click', () => {
+        inputRecipient.value = currentData.recipient;
+        inputSender.value = currentData.sender;
+        inputLetter.value = currentData.letter;
+        inputPlace.value = currentData.place;
+        inputDate.value = currentData.date;
+        inputDress.value = currentData.dress;
+        copyFeedback.classList.add('hidden');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      document.getElementById('btn-close-customize').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      function syncDataFromInputs() {
+        currentData.recipient = inputRecipient.value.trim() || defaultData.recipient;
+        currentData.sender = inputSender.value.trim() || defaultData.sender;
+        currentData.letter = inputLetter.value.trim() || defaultData.letter;
+        currentData.place = inputPlace.value.trim() || defaultData.place;
+        currentData.date = inputDate.value.trim() || defaultData.date;
+        currentData.dress = inputDress.value.trim() || defaultData.dress;
+        renderData();
+      }
+
+      document.getElementById('btn-apply-changes').addEventListener('click', () => {
+        syncDataFromInputs();
+        closeModal();
+      });
+
+      document.getElementById('btn-copy-share-link').addEventListener('click', () => {
+        syncDataFromInputs();
+        const shareUrl = new URL(window.location.href.split('?')[0]);
+        shareUrl.searchParams.set('to', currentData.recipient);
+        shareUrl.searchParams.set('from', currentData.sender);
+        shareUrl.searchParams.set('msg', currentData.letter);
+        shareUrl.searchParams.set('place', currentData.place);
+        shareUrl.searchParams.set('date', currentData.date);
+        shareUrl.searchParams.set('dress', currentData.dress);
+
+        // Copie compatible avec tous les navigateurs et environnements iFrame
+        const tempInput = document.createElement('textarea');
+        tempInput.value = shareUrl.toString();
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        copyFeedback.classList.remove('hidden');
+        playChime(['E5', 'B5']);
+      });
+    });
+  </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyeux Anniversaire Mon Amour 🎂💖</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts : Polices romantiques et élégantes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Tone.js pour les douces mélodies et effets sonores sans fichiers externes -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+  <style>
+    :root {
+      --bg-rose: #fff0f5;
+      --bg-peach: #ffe4e1;
+      --bg-cream: #fffaf0;
+      --accent-pink: #f43f5e;
+      --accent-gold: #d97706;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #fff0f5 0%, #ffe6eb 45%, #fff5eb 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+      color: #4a2c36;
+      user-select: none;
+    }
+
+    .font-handwriting {
+      font-family: 'Dancing Script', cursive;
+    }
+
+    .font-serif-elegant {
+      font-family: 'Lora', serif;
+    }
+
+    /* Arrière-plan de cœurs flottants */
+    .floating-hearts-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .bg-heart {
+      position: absolute;
+      bottom: -40px;
+      opacity: 0;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(0.8) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.45;
+      }
+      85% {
+        opacity: 0.35;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.2) rotate(25deg);
+        opacity: 0;
+      }
+    }
+
+    /* Animations du petit chat mignon */
+    @keyframes catBreathe {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes catBlink {
+      0%, 92%, 98%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.08); }
+    }
+
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(-6deg); }
+      50% { transform: rotate(12deg); }
+    }
+
+    @keyframes earTwitchLeft {
+      0%, 85%, 100% { transform: rotate(0deg); }
+      90% { transform: rotate(-7deg); }
+      95% { transform: rotate(2deg); }
+    }
+
+    @keyframes earTwitchRight {
+      0%, 70%, 100% { transform: rotate(0deg); }
+      75% { transform: rotate(7deg); }
+      80% { transform: rotate(-2deg); }
+    }
+
+    @keyframes giftPulse {
+      0%, 100% { transform: scale(1) rotate(0deg); filter: drop-shadow(0 6px 12px rgba(244, 63, 94, 0.25)); }
+      25% { transform: scale(1.06) rotate(-2.5deg); filter: drop-shadow(0 10px 18px rgba(244, 63, 94, 0.45)); }
+      50% { transform: scale(1.03) rotate(0deg); }
+      75% { transform: scale(1.06) rotate(2.5deg); filter: drop-shadow(0 10px 18px rgba(244, 63, 94, 0.45)); }
+    }
+
+    @keyframes sparkleTwinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.7); }
+      50% { opacity: 1; transform: scale(1.25); }
+    }
+
+    .cat-body-group {
+      animation: catBreathe 3.2s ease-in-out infinite;
+    }
+
+    .cat-eye {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: catBlink 4.5s infinite;
+    }
+
+    .cat-tail {
+      transform-origin: 72px 215px;
+      animation: tailWag 2.8s ease-in-out infinite;
+    }
+
+    .cat-ear-left {
+      transform-origin: 95px 85px;
+      animation: earTwitchLeft 5.5s infinite;
+    }
+
+    .cat-ear-right {
+      transform-origin: 185px 85px;
+      animation: earTwitchRight 6.2s infinite;
+    }
+
+    .interactive-gift {
+      transform-origin: 140px 215px;
+      animation: giftPulse 2.4s ease-in-out infinite;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .interactive-gift:hover {
+      animation-play-state: paused;
+      transform: scale(1.1);
+    }
+
+    .interactive-gift:active {
+      transform: scale(0.95);
+    }
+
+    .sparkle-star {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: sparkleTwinkle 2s ease-in-out infinite;
+    }
+
+    /* Papier à lettres texturé */
+    .letter-paper {
+      background-color: #fffdf9;
+      background-image: 
+        radial-gradient(rgba(244, 63, 94, 0.04) 1px, transparent 0),
+        linear-gradient(to bottom, transparent 96%, rgba(226, 203, 211, 0.35) 97%);
+      background-size: 20px 20px, 100% 32px;
+      box-shadow: 0 20px 45px -10px rgba(136, 19, 55, 0.15), 0 0 0 1px rgba(244, 63, 94, 0.12);
+    }
+
+    /* Carte invitation dorée */
+    .golden-ticket {
+      background: linear-gradient(145deg, #ffffff 0%, #fff8f3 100%);
+      border: 2px solid #f3d299;
+      box-shadow: 0 20px 45px -10px rgba(180, 83, 9, 0.15);
+    }
+
+    /* Transitions entre écrans */
+    .screen-section {
+      transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .screen-hidden {
+      opacity: 0;
+      transform: translateY(18px) scale(0.98);
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+      visibility: hidden;
+    }
+
+    .screen-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+      position: relative;
+      visibility: visible;
+    }
+
+    /* Canvas confettis */
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 50;
+    }
+  </style>
+</head>
+<body class="relative flex flex-col items-center justify-center p-4 sm:p-6">
+
+  <!-- Arrière-plan cœurs flottants -->
+  <div id="floating-hearts" class="floating-hearts-container" aria-hidden="true"></div>
+
+  <!-- Canvas pour l'explosion de confettis et cœurs -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Barre supérieure discrète : Son & Personnalisation -->
+  <header class="fixed top-3 right-3 left-3 z-40 flex items-center justify-between max-w-2xl mx-auto pointer-events-none">
+    <div class="pointer-events-auto flex items-center gap-2">
+      <button id="btn-open-customize" type="button"
+        class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-rose-200/80 text-rose-700 text-xs font-semibold shadow-sm hover:bg-white hover:shadow transition active:scale-95"
+        title="Personnaliser le prénom, la lettre ou le restaurant avant d'envoyer le lien">
+        <span>✏️</span>
+        <span>Personnaliser</span>
+      </button>
+
+      <div id="visit-counter-badge"
+        class="flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-rose-200/70 text-rose-700/80 text-xs font-semibold shadow-sm"
+        title="Compteur anonyme de clics sur le lien (aucune donnée personnelle collectée)">
+        <span>👁️</span>
+        <span>Vues :</span>
+        <span id="visit-count-value">...</span>
+      </div>
+    </div>
+
+    <button id="btn-toggle-sound" type="button"
+      class="pointer-events-auto flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/80 backdrop-blur-md border border-rose-200/80 text-rose-700 text-xs font-semibold shadow-sm hover:bg-white hover:shadow transition active:scale-95"
+      aria-label="Activer ou couper les effets sonores">
+      <span id="sound-icon">🔈</span>
+      <span id="sound-label">Son activé</span>
+    </button>
+  </header>
+
+  <!-- CONTENEUR PRINCIPAL -->
+  <main class="relative z-10 w-full max-w-xl mx-auto my-auto pt-10 pb-6">
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 1 : ÉCRAN D'ACCUEIL AVEC LE PETIT CHAT ET LE CADEAU -->
+    <!-- ========================================================= -->
+    <section id="step-1" class="screen-section screen-visible flex flex-col items-center text-center">
+      
+      <!-- Bulle de dialogue romantique -->
+      <div class="relative bg-white/90 backdrop-blur-md border border-rose-200 rounded-3xl px-6 py-4 shadow-lg shadow-rose-200/40 mb-3 max-w-md mx-auto">
+        <span class="inline-block text-xs uppercase tracking-widest text-rose-400 font-bold mb-1">Une journée très spéciale ✨</span>
+        <h1 class="font-handwriting text-3xl sm:text-4xl text-rose-600 font-bold leading-tight">
+          Joyeux Anniversaire <span id="display-recipient-hero">mon amour</span> ! 🎂💖
+        </h1>
+        <p class="text-sm sm:text-base text-rose-900/80 mt-2 font-medium">
+          J’ai apporté quelque chose de très spécial rien que pour toi…
+        </p>
+        <!-- Petite flèche de la bulle vers le chat -->
+        <div class="w-4 h-4 bg-white border-r border-b border-rose-200 rotate-45 mx-auto -mb-6 mt-2"></div>
+      </div>
+
+      <!-- Illustration SVG animée : Petit chat mignon tenant une boîte cadeau -->
+      <div class="relative w-64 h-64 sm:w-72 sm:h-72 flex items-center justify-center my-1">
+        <svg viewBox="0 0 280 280" class="w-full h-full overflow-visible" role="img" aria-label="Petit chat mignon tenant un cadeau">
+          <defs>
+            <radialGradient id="catFur" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#fffdfb"/>
+              <stop offset="100%" stop-color="#f7e6dc"/>
+            </radialGradient>
+            <linearGradient id="giftBoxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fb7185"/>
+              <stop offset="100%" stop-color="#e11d48"/>
+            </linearGradient>
+            <linearGradient id="giftLidGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fda4af"/>
+              <stop offset="100%" stop-color="#f43f5e"/>
+            </linearGradient>
+            <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fde047"/>
+              <stop offset="100%" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Ombre douce au sol -->
+          <ellipse cx="140" cy="258" rx="75" ry="12" fill="rgba(190, 24, 93, 0.12)" />
+
+          <!-- Queue du chat qui remue -->
+          <path class="cat-tail" d="M 85 220 C 35 215, 25 165, 52 150 C 65 143, 72 158, 60 168 C 46 178, 56 202, 88 206 Z"
+                fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" stroke-linecap="round" />
+
+          <!-- Groupe corps & tête du chat -->
+          <g class="cat-body-group">
+            <!-- Corps assis -->
+            <path d="M 82 238 C 78 180, 95 148, 140 148 C 185 148, 202 180, 198 238 C 198 250, 180 255, 140 255 C 100 255, 82 250, 82 238 Z"
+                  fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" />
+
+            <!-- Petit collier rose avec pendentif cœur -->
+            <path d="M 105 152 Q 140 166 175 152" fill="none" stroke="#f43f5e" stroke-width="5" stroke-linecap="round" />
+            <path d="M 140 168 C 136 162, 129 164, 132 170 C 135 174, 140 178, 140 178 C 140 178, 145 174, 148 170 C 151 164, 144 162, 140 168 Z"
+                  fill="#fbbf24" />
+
+            <!-- Oreille gauche -->
+            <g class="cat-ear-left">
+              <path d="M 86 96 L 74 42 C 73 37, 79 35, 83 38 L 118 68 Z"
+                    fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M 90 88 L 82 50 L 110 71 Z" fill="#fbcfe8" />
+            </g>
+
+            <!-- Oreille droite -->
+            <g class="cat-ear-right">
+              <path d="M 194 96 L 206 42 C 207 37, 201 35, 197 38 L 162 68 Z"
+                    fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" stroke-linejoin="round" />
+              <path d="M 190 88 L 198 50 L 170 71 Z" fill="#fbcfe8" />
+            </g>
+
+            <!-- Tête ronde et dodue -->
+            <ellipse cx="140" cy="108" rx="64" ry="52" fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.5" />
+
+            <!-- Petites taches douces sur le front -->
+            <path d="M 132 58 L 132 68 M 140 56 L 140 70 M 148 58 L 148 68" stroke="#ebd1c3" stroke-width="3" stroke-linecap="round" />
+
+            <!-- Yeux expressifs qui clignent -->
+            <g class="cat-eye">
+              <ellipse cx="114" cy="105" rx="8.5" ry="10.5" fill="#3b232a" />
+              <circle cx="111" cy="101" r="3.2" fill="#ffffff" />
+              <circle cx="117" cy="108" r="1.4" fill="#ffffff" />
+            </g>
+            <g class="cat-eye">
+              <ellipse cx="166" cy="105" rx="8.5" ry="10.5" fill="#3b232a" />
+              <circle cx="163" cy="101" r="3.2" fill="#ffffff" />
+              <circle cx="169" cy="108" r="1.4" fill="#ffffff" />
+            </g>
+
+            <!-- Joues roses -->
+            <ellipse cx="97" cy="118" rx="9" ry="5.5" fill="#fda4af" opacity="0.65" />
+            <ellipse cx="183" cy="118" rx="9" ry="5.5" fill="#fda4af" opacity="0.65" />
+
+            <!-- Petit nez rose et sourire mignon -->
+            <path d="M 136 115 Q 140 113 144 115 Q 142 120 140 120 Q 138 120 136 115 Z" fill="#fb7185" />
+            <path d="M 130 123 Q 135 128 140 122 Q 145 128 150 123" fill="none" stroke="#5c3a44" stroke-width="2.2" stroke-linecap="round" />
+
+            <!-- Moustaches -->
+            <g stroke="#d6b8aa" stroke-width="1.8" stroke-linecap="round">
+              <line x1="65" y1="108" x2="86" y2="111" />
+              <line x1="63" y1="118" x2="85" y2="117" />
+              <line x1="194" y1="111" x2="215" y2="108" />
+              <line x1="195" y1="117" x2="217" y2="118" />
+            </g>
+
+            <!-- Pattes arrière -->
+            <ellipse cx="102" cy="248" rx="18" ry="10" fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.2" />
+            <ellipse cx="178" cy="248" rx="18" ry="10" fill="url(#catFur)" stroke="#e5c8ba" stroke-width="2.2" />
+          </g>
+
+          <!-- BOÎTE CADEAU INTERACTIVE ENTRE SES PATTES -->
+          <g id="gift-box-trigger" class="interactive-gift" role="button" tabindex="0" aria-label="Ouvrir la boîte cadeau">
+            <!-- Halo lumineux subtil derrière le cadeau -->
+            <circle cx="140" cy="212" r="46" fill="rgba(251, 113, 133, 0.16)" />
+
+            <!-- Corps de la boîte -->
+            <rect x="103" y="192" width="74" height="54" rx="8" fill="url(#giftBoxGrad)" stroke="#be123c" stroke-width="2" />
+            <!-- Ruban vertical boîte -->
+            <rect x="133" y="192" width="14" height="54" fill="url(#ribbonGrad)" />
+
+            <!-- Couvercle de la boîte -->
+            <rect x="98" y="179" width="84" height="17" rx="5" fill="url(#giftLidGrad)" stroke="#be123c" stroke-width="2" />
+            <!-- Ruban vertical couvercle -->
+            <rect x="133" y="179" width="14" height="17" fill="url(#ribbonGrad)" />
+
+            <!-- Nœud papillon doré sur le dessus -->
+            <path d="M 140 179 C 124 162, 110 172, 122 179 Z" fill="url(#ribbonGrad)" stroke="#d97706" stroke-width="1.5" />
+            <path d="M 140 179 C 156 162, 170 172, 158 179 Z" fill="url(#ribbonGrad)" stroke="#d97706" stroke-width="1.5" />
+            <circle cx="140" cy="178" r="5" fill="#fbbf24" stroke="#d97706" stroke-width="1.5" />
+
+            <!-- Étincelles autour du cadeau -->
+            <path class="sparkle-star" d="M 86 172 L 89 179 L 96 182 L 89 185 L 86 192 L 83 185 L 76 182 L 83 179 Z" fill="#fbbf24" />
+            <path class="sparkle-star" style="animation-delay: 0.7s;" d="M 194 168 L 196 174 L 202 176 L 196 178 L 194 184 L 192 178 L 186 176 L 192 174 Z" fill="#fbbf24" />
+            <path class="sparkle-star" style="animation-delay: 1.3s;" d="M 140 144 L 142 149 L 147 151 L 142 153 L 140 158 L 138 153 L 133 151 L 138 149 Z" fill="#f43f5e" />
+
+            <!-- Pattes avant du chat tenant délicatement les côtés du cadeau -->
+            <ellipse cx="97" cy="214" rx="13" ry="10" transform="rotate(-15 97 214)" fill="#fffdfb" stroke="#e5c8ba" stroke-width="2.2" />
+            <ellipse cx="183" cy="214" rx="13" ry="10" transform="rotate(15 183 214)" fill="#fffdfb" stroke="#e5c8ba" stroke-width="2.2" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Bouton d'appel à l'action clair et accessible sur mobile -->
+      <button id="btn-open-gift" type="button"
+        class="mt-2 group relative inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-bold text-base sm:text-lg shadow-lg shadow-rose-400/40 hover:from-rose-600 hover:to-pink-600 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all">
+        <span class="text-xl group-hover:scale-125 transition-transform">🎁</span>
+        <span>Appuie sur le cadeau que je tiens pour toi...</span>
+      </button>
+      <p class="text-xs text-rose-700/60 mt-2.5">Touche la boîte cadeau ou le bouton ci-dessus ✨</p>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 2 : LE CHOIX ENTRE LES DEUX SURPRISES               -->
+    <!-- ========================================================= -->
+    <section id="step-2" class="screen-section screen-hidden flex flex-col items-center text-center">
+      <div class="mb-6">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-rose-100 text-rose-600 text-xs font-bold tracking-wide uppercase mb-2">
+          Surprise débloquée 🎉
+        </span>
+        <h2 class="font-handwriting text-4xl sm:text-5xl text-rose-600 font-bold">
+          Deux surprises t’attendent…
+        </h2>
+        <p class="text-sm sm:text-base text-rose-900/75 mt-2 max-w-md mx-auto">
+          Choisis la case que tu veux ouvrir en premier (ne t’inquiète pas, tu pourras découvrir les deux !) 💕
+        </p>
+      </div>
+
+      <!-- Grille des 2 cases interactives -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 w-full">
+        
+        <!-- CASE 1 : Une lettre d'amour -->
+        <button id="choice-letter" type="button"
+          class="group relative flex flex-col items-center justify-between p-6 sm:p-7 rounded-3xl bg-white/95 backdrop-blur-md border-2 border-rose-200 hover:border-rose-400 shadow-xl shadow-rose-200/40 hover:shadow-2xl hover:-translate-y-1.5 transition-all text-center">
+          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-rose-100 to-pink-200 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-inner">
+            <!-- Icône enveloppe élégante SVG -->
+            <svg viewBox="0 0 64 64" class="w-11 h-11">
+              <rect x="6" y="14" width="52" height="36" rx="6" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5"/>
+              <path d="M 8 17 L 32 35 L 56 17" fill="none" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 32 30 C 29 26, 23 27, 25 32 C 27 36, 32 39, 32 39 C 32 39, 37 36, 39 32 C 41 27, 35 26, 32 30 Z" fill="#f43f5e"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-rose-400">Surprise N°1</span>
+            <h3 class="font-handwriting text-3xl text-rose-700 font-bold mt-0.5">Une lettre d'amour 💌</h3>
+            <p class="text-xs sm:text-sm text-rose-900/70 mt-2">
+              Quelques mots doux écrits avec tout mon cœur rien que pour toi.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-rose-600 bg-rose-50 px-4 py-2 rounded-full group-hover:bg-rose-500 group-hover:text-white transition-colors">
+            Lire la lettre <span>→</span>
+          </span>
+        </button>
+
+        <!-- CASE 2 : Une surprise gourmande -->
+        <button id="choice-dinner" type="button"
+          class="group relative flex flex-col items-center justify-between p-6 sm:p-7 rounded-3xl bg-white/95 backdrop-blur-md border-2 border-amber-200 hover:border-amber-400 shadow-xl shadow-amber-200/40 hover:shadow-2xl hover:-translate-y-1.5 transition-all text-center">
+          <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-amber-100 to-orange-100 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-inner">
+            <!-- Icône cloche de service gastronomique SVG -->
+            <svg viewBox="0 0 64 64" class="w-11 h-11">
+              <circle cx="32" cy="14" r="3.5" fill="#d97706"/>
+              <path d="M 12 42 C 12 27, 21 18, 32 18 C 43 18, 52 27, 52 42 Z" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+              <path d="M 20 35 C 21 28, 25 24, 30 23" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <rect x="7" y="42" width="50" height="5" rx="2.5" fill="#f59e0b"/>
+              <path d="M 48 12 L 50 16 L 54 18 L 50 20 L 48 24 L 46 20 L 42 18 L 46 16 Z" fill="#f43f5e"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-500">Surprise N°2</span>
+            <h3 class="font-handwriting text-3xl text-amber-800 font-bold mt-0.5">Une surprise gourmande 🍽️✨</h3>
+            <p class="text-xs sm:text-sm text-amber-950/70 mt-2">
+              Une invitation spéciale pour célébrer ton anniversaire en amoureux.
+            </p>
+          </div>
+          <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 bg-amber-50 px-4 py-2 rounded-full group-hover:bg-amber-500 group-hover:text-white transition-colors">
+            Découvrir l'invitation <span>→</span>
+          </span>
+        </button>
+
+      </div>
+
+      <button id="btn-back-to-cat" type="button"
+        class="mt-7 text-xs font-semibold text-rose-500 hover:text-rose-700 underline underline-offset-4 transition">
+        ← Revoir le petit chat
+      </button>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 3A : LA LETTRE D'AMOUR ROMANTIQUE                   -->
+    <!-- ========================================================= -->
+    <section id="step-letter" class="screen-section screen-hidden w-full">
+      <div class="letter-paper rounded-3xl p-6 sm:p-10 relative">
+        <!-- Petit cachet de cire décoratif en haut à droite -->
+        <div class="absolute -top-4 right-6 w-12 h-12 rounded-full bg-gradient-to-br from-rose-500 to-red-700 shadow-md flex items-center justify-center text-white text-lg border-2 border-rose-300" aria-hidden="true">
+          ❤️
+        </div>
+
+        <div class="text-center border-b border-rose-200/70 pb-4 mb-6">
+          <p class="text-xs uppercase tracking-widest text-rose-400 font-semibold">Pour toi, en ce jour merveilleux</p>
+          <h2 class="font-handwriting text-3xl sm:text-4xl text-rose-600 font-bold mt-1">
+            Mon amour <span id="display-letter-name">chérie</span>,
+          </h2>
+        </div>
+
+        <div id="display-letter-body" class="font-serif-elegant text-sm sm:text-base text-rose-950/90 leading-relaxed space-y-4">
+          <p>
+            En ce jour si spécial, je voulais prendre un moment rien que pour toi, pour te dire à quel point ta présence illumine chacune de mes journées. Depuis que tu es entrée dans ma vie, chaque instant ordinaire est devenu un souvenir précieux.
+          </p>
+          <p>
+            J’admire ton sourire, ta douceur, ton rire communicatif et cette façon unique que tu as de rendre le monde plus beau autour de toi. Tu es mon refuge, ma complice et ma plus belle histoire.
+          </p>
+          <p>
+            Je te souhaite un merveilleux anniversaire rempli de bonheur, de rêves réalisés et d’amour infini. Merci d’être la femme extraordinaire que tu es.
+          </p>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-rose-200/60 flex flex-col items-end text-right">
+          <p class="font-handwriting text-2xl sm:text-3xl text-rose-600 font-bold">
+            Je t’aime plus que tout 💖
+          </p>
+          <p id="display-sender-name" class="font-serif-elegant italic text-sm text-rose-800/80 mt-1">
+            Ton amoureux
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation vers l'autre surprise -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <button type="button" data-goto="step-2"
+          class="px-5 py-2.5 rounded-full bg-white/90 border border-rose-200 text-rose-700 text-sm font-semibold shadow-sm hover:bg-white transition active:scale-95">
+          ← Retour aux deux surprises
+        </button>
+        <button type="button" data-goto="step-dinner"
+          class="px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-sm font-semibold shadow-md hover:from-amber-600 hover:to-orange-600 transition active:scale-95">
+          Voir la 2ᵉ surprise 🍽️✨
+        </button>
+      </div>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- ÉTAPE 3B : LA SURPRISE GOURMANDE (INVITATION RESTO)       -->
+    <!-- ========================================================= -->
+    <section id="step-dinner" class="screen-section screen-hidden w-full">
+      <div class="golden-ticket rounded-3xl p-6 sm:p-9 relative overflow-hidden text-center">
+        <!-- Coins décoratifs -->
+        <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-100/80 border border-amber-300 text-amber-800 text-xs font-bold uppercase tracking-widest mb-3">
+          <span>✨ Invitation VIP ✨</span>
+        </div>
+
+        <h2 class="font-handwriting text-4xl sm:text-5xl text-amber-800 font-bold">
+          Bon pour un Dîner en Amoureux
+        </h2>
+        <p class="font-serif-elegant italic text-sm sm:text-base text-amber-900/75 mt-2">
+          Parce qu’une princesse mérite d’être célébrée comme il se doit…
+        </p>
+
+        <!-- Encadré des détails de l'invitation -->
+        <div class="my-6 bg-amber-50/70 border border-amber-200/80 rounded-2xl p-5 text-left space-y-3.5">
+          <div class="flex items-start gap-3">
+            <span class="text-xl mt-0.5">📍</span>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-700/80">Lieu du rendez-vous</p>
+              <p id="display-resto-place" class="font-serif-elegant font-semibold text-amber-950 text-sm sm:text-base">
+                Le restaurant de ton choix (je m’occupe de tout !)
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 border-t border-amber-200/60 pt-3">
+            <span class="text-xl mt-0.5">🕯️</span>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-700/80">Date & Heure</p>
+              <p id="display-resto-date" class="font-serif-elegant font-semibold text-amber-950 text-sm sm:text-base">
+                Ce soir / Dès que tu es prête
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3 border-t border-amber-200/60 pt-3">
+            <span class="text-xl mt-0.5">👗</span>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-700/80">Dress Code</p>
+              <p id="display-resto-dress" class="font-serif-elegant font-semibold text-amber-950 text-sm sm:text-base">
+                Toi, tout simplement magnifique ✨
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bouton d'acceptation interactif -->
+        <div id="rsvp-action-zone">
+          <button id="btn-accept-dinner" type="button"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-500 via-pink-500 to-amber-500 text-white font-bold text-base shadow-lg shadow-rose-300/50 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all">
+            J’accepte l’invitation avec plaisir ! 💖
+          </button>
+        </div>
+
+        <!-- Message de confirmation festif (affiché après clic) -->
+        <div id="rsvp-confirmed-box" class="hidden mt-4 p-4 rounded-2xl bg-rose-50 border border-rose-200 text-rose-800 animate-fade-in">
+          <p class="font-handwriting text-3xl text-rose-600 font-bold">
+            C’est officiel, j’ai hâte ! 🥂💕
+          </p>
+          <p class="text-xs sm:text-sm mt-1">
+            Envoie-moi vite un petit message ou une capture d’écran pour me dire quel restaurant te fait envie !
+          </p>
+        </div>
+      </div>
+
+      <!-- Navigation vers l'autre surprise -->
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+        <button type="button" data-goto="step-2"
+          class="px-5 py-2.5 rounded-full bg-white/90 border border-rose-200 text-rose-700 text-sm font-semibold shadow-sm hover:bg-white transition active:scale-95">
+          ← Retour aux deux surprises
+        </button>
+        <button type="button" data-goto="step-letter"
+          class="px-5 py-2.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white text-sm font-semibold shadow-md hover:from-rose-600 hover:to-pink-600 transition active:scale-95">
+          Lire la lettre d'amour 💌
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========================================================= -->
+  <!-- MODALE DE PERSONNALISATION (POUR ADAPTER LE TEXTE & LIEN) -->
+  <!-- ========================================================= -->
+  <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-rose-950/40 backdrop-blur-sm p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-2xl border border-rose-100">
+      <div class="flex items-center justify-between border-b border-rose-100 pb-3 mb-4">
+        <h3 class="font-handwriting text-3xl text-rose-600 font-bold">Personnaliser ta surprise ✨</h3>
+        <button id="btn-close-customize" type="button" class="w-8 h-8 rounded-full bg-rose-50 text-rose-600 hover:bg-rose-100 flex items-center justify-center font-bold">
+          ✕
+        </button>
+      </div>
+
+      <p class="text-xs text-rose-900/70 mb-4">
+        Modifie les informations ci-dessous, puis clique sur <strong>« Copier le lien personnalisé »</strong> pour lui envoyer directement sur WhatsApp, Instagram ou SMS !
+      </p>
+
+      <div class="space-y-3 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-rose-800 mb-1">Son petit nom / Prénom</label>
+            <input id="input-recipient" type="text" class="w-full px-3 py-2 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500" placeholder="mon amour">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-rose-800 mb-1">Ta signature</label>
+            <input id="input-sender" type="text" class="w-full px-3 py-2 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500" placeholder="Ton amoureux">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-rose-800 mb-1">Texte de la lettre d'amour</label>
+          <textarea id="input-letter" rows="4" class="w-full px-3 py-2 rounded-xl border border-rose-200 focus:outline-none focus:border-rose-500 text-xs leading-relaxed"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-amber-800 mb-1">Restaurant proposé</label>
+          <input id="input-place" type="text" class="w-full px-3 py-2 rounded-xl border border-amber-200 focus:outline-none focus:border-amber-500">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-amber-800 mb-1">Date & Heure</label>
+            <input id="input-date" type="text" class="w-full px-3 py-2 rounded-xl border border-amber-200 focus:outline-none focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-amber-800 mb-1">Dress Code</label>
+            <input id="input-dress" type="text" class="w-full px-3 py-2 rounded-xl border border-amber-200 focus:outline-none focus:border-amber-500">
+          </div>
+        </div>
+      </div>
+
+      <!-- Zone de feedback de copie -->
+      <div id="copy-feedback" class="hidden mt-3 p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold text-center">
+        ✅ Lien personnalisé copié ! Tu peux maintenant le coller et lui envoyer.
+      </div>
+
+      <p class="mt-3 text-[11px] text-rose-800/60 leading-snug">
+        💡 <strong>Compteur anonyme :</strong> Le badge « Vues » en haut compte simplement les ouvertures du lien sans enregistrer d'informations personnelles. Pour repartir de zéro plus tard, tu peux changer la clé du compteur dans le code.
+      </p>
+
+      <div class="mt-4 flex flex-col sm:flex-row gap-2.5">
+        <button id="btn-copy-share-link" type="button"
+          class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-rose-500 to-pink-500 text-white font-bold text-xs sm:text-sm shadow hover:from-rose-600 hover:to-pink-600 transition">
+          🔗 Copier le lien personnalisé
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- SCRIPT INTERACTIF : ANIMATIONS, CONFETTIS, SONS & ÉTATS   -->
+  <!-- ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // --- 1. GESTION DES DONNÉES ET PARAMÈTRES D'URL ---
+      const defaultData = {
+        recipient: 'mon amour',
+        sender: 'Ton amoureux',
+        letter: "En ce jour si spécial, je voulais prendre un moment rien que pour toi, pour te dire à quel point ta présence illumine chacune de mes journées. Depuis que tu es entrée dans ma vie, chaque instant ordinaire est devenu un souvenir précieux.\n\nJ’admire ton sourire, ta douceur, ton rire communicatif et cette façon unique que tu as de rendre le monde plus beau autour de toi. Tu es mon refuge, ma complice et ma plus belle histoire.\n\nJe te souhaite un merveilleux anniversaire rempli de bonheur, de rêves réalisés et d’amour infini. Merci d’être la femme extraordinaire que tu es.",
+        place: 'Le restaurant de ton choix (je m’occupe de tout !)',
+        date: 'Ce soir / Dès que tu es prête',
+        dress: 'Toi, tout simplement magnifique ✨'
+      };
+
+      // Lecture éventuelle des paramètres personnalisés passés dans l'URL
+      const urlParams = new URLSearchParams(window.location.search);
+      const currentData = {
+        recipient: urlParams.get('to') || defaultData.recipient,
+        sender: urlParams.get('from') || defaultData.sender,
+        letter: urlParams.get('msg') || defaultData.letter,
+        place: urlParams.get('place') || defaultData.place,
+        date: urlParams.get('date') || defaultData.date,
+        dress: urlParams.get('dress') || defaultData.dress
+      };
+
+      function renderData() {
+        document.getElementById('display-recipient-hero').textContent = currentData.recipient;
+        document.getElementById('display-letter-name').textContent = currentData.recipient;
+        document.getElementById('display-sender-name').textContent = currentData.sender;
+        document.getElementById('display-resto-place').textContent = currentData.place;
+        document.getElementById('display-resto-date').textContent = currentData.date;
+        document.getElementById('display-resto-dress').textContent = currentData.dress;
+
+        // Formatage des paragraphes de la lettre en toute sécurité
+        const letterContainer = document.getElementById('display-letter-body');
+        letterContainer.innerHTML = '';
+        const paragraphs = currentData.letter.split(/\n+/).filter(p => p.trim() !== '');
+        paragraphs.forEach(text => {
+          const p = document.createElement('p');
+          p.textContent = text;
+          letterContainer.appendChild(p);
+        });
+      }
+
+      renderData();
+
+      // --- 1B. COMPTEUR DE VISITES ANONYME (SANS DONNÉES PERSONNELLES) ---
+      const visitCountEl = document.getElementById('visit-count-value');
+      const counterKey = 'anniv_surprise_link_visits_v1';
+      const localStorageKey = 'anniv_surprise_local_visits_v1';
+
+      function updateLocalFallbackCount() {
+        try {
+          const currentLocal = parseInt(localStorage.getItem(localStorageKey) || '0', 10) + 1;
+          localStorage.setItem(localStorageKey, String(currentLocal));
+          visitCountEl.textContent = String(currentLocal);
+        } catch (e) {
+          visitCountEl.textContent = '1';
+        }
+      }
+
+      async function incrementAnonymousVisitCounter() {
+        try {
+          const response = await fetch(`https://countapi.mileshilliard.com/api/v1/hit/${encodeURIComponent(counterKey)}`, {
+            method: 'GET',
+            cache: 'no-store'
+          });
+          if (!response.ok) {
+            throw new Error('Réponse compteur invalide');
+          }
+          const data = await response.json();
+          if (typeof data.value === 'number') {
+            visitCountEl.textContent = String(data.value);
+          } else {
+            updateLocalFallbackCount();
+          }
+        } catch (e) {
+          // Secours local si hors ligne ou requête bloquée
+          updateLocalFallbackCount();
+        }
+      }
+
+      incrementAnonymousVisitCounter();
+
+      // --- 2. GÉNÉRATION DES CŒURS FLOTTANTS EN ARRIÈRE-PLAN ---
+      const heartsContainer = document.getElementById('floating-hearts');
+      const heartSymbols = ['💖', '💕', '💗', '🌸', '✨', '🤍'];
+
+      function createFloatingHearts() {
+        const count = window.innerWidth < 600 ? 14 : 22;
+        for (let i = 0; i < count; i++) {
+          const span = document.createElement('span');
+          span.className = 'bg-heart';
+          span.textContent = heartSymbols[i % heartSymbols.length];
+          span.style.left = Math.random() * 100 + 'vw';
+          span.style.fontSize = (14 + Math.random() * 16) + 'px';
+          span.style.animationDuration = (9 + Math.random() * 10) + 's';
+          span.style.animationDelay = (-Math.random() * 15) + 's';
+          heartsContainer.appendChild(span);
+        }
+      }
+      createFloatingHearts();
+
+      // --- 3. EFFETS SONORES DOUX AVEC TONE.JS ---
+      let soundEnabled = true;
+      let synth = null;
+
+      function initAudio() {
+        if (!synth && typeof Tone !== 'undefined') {
+          synth = new Tone.PolySynth(Tone.Synth, {
+            oscillator: { type: 'sine' },
+            envelope: { attack: 0.02, decay: 0.2, sustain: 0.1, release: 0.8 }
+          }).toDestination();
+          synth.volume.value = -10;
+        }
+      }
+
+      async function playChime(notes = ['C5', 'E5', 'G5', 'B5']) {
+        if (!soundEnabled || typeof Tone === 'undefined') return;
+        try {
+          await Tone.start();
+          initAudio();
+          const now = Tone.now();
+          notes.forEach((note, index) => {
+            synth.triggerAttackRelease(note, '8n', now + index * 0.09);
+          });
+        } catch (e) {
+          // Ignorer silencieusement si le navigateur bloque l'audio
+        }
+      }
+
+      const btnToggleSound = document.getElementById('btn-toggle-sound');
+      btnToggleSound.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        document.getElementById('sound-icon').textContent = soundEnabled ? '🔈' : '🔇';
+        document.getElementById('sound-label').textContent = soundEnabled ? 'Son activé' : 'Son coupé';
+        if (soundEnabled) playChime(['E5', 'G5']);
+      });
+
+      // --- 4. SYSTÈME DE CONFETTIS & CŒURS SUR CANVAS ---
+      const canvas = document.getElementById('confetti-canvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let animationFrameId = null;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      function launchConfetti(mode = 'celebration') {
+        const colors = ['#f43f5e', '#fb7185', '#fbbf24', '#f59e0b', '#ec4899', '#fda4af'];
+        const count = mode === 'hearts' ? 65 : 110;
+        const originX = canvas.width / 2;
+        const originY = canvas.height * 0.45;
+
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 3 + Math.random() * 9;
+          particles.push({
+            x: originX + (Math.random() - 0.5) * 80,
+            y: originY + (Math.random() - 0.5) * 40,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 4,
+            size: 6 + Math.random() * 8,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            rotation: Math.random() * 360,
+            vRot: (Math.random() - 0.5) * 10,
+            isHeart: mode === 'hearts' ? true : Math.random() > 0.45,
+            alpha: 1
+          });
+        }
+
+        if (!animationFrameId) {
+          animateConfetti();
+        }
+      }
+
+      function drawHeartShape(x, y, size, color, rotation, alpha) {
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate((rotation * Math.PI) / 180);
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = color;
+        ctx.beginPath();
+        const topCurveHeight = size * 0.3;
+        ctx.moveTo(0, topCurveHeight);
+        ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
+        ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.3, 0, size);
+        ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.3, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
+        ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+        ctx.closePath();
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function animateConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.22; // gravité douce
+          p.vx *= 0.99;
+          p.rotation += p.vRot;
+          p.alpha -= 0.011;
+
+          if (p.alpha > 0) {
+            if (p.isHeart) {
+              drawHeartShape(p.x, p.y, p.size * 1.4, p.color, p.rotation, p.alpha);
+            } else {
+              ctx.save();
+              ctx.translate(p.x, p.y);
+              ctx.rotate((p.rotation * Math.PI) / 180);
+              ctx.globalAlpha = p.alpha;
+              ctx.fillStyle = p.color;
+              ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+              ctx.restore();
+            }
+          }
+        });
+
+        particles = particles.filter(p => p.alpha > 0);
+        if (particles.length > 0) {
+          animationFrameId = requestAnimationFrame(animateConfetti);
+        } else {
+          animationFrameId = null;
+        }
+      }
+
+      // --- 5. NAVIGATION ENTRE LES ÉTAPES ---
+      const screens = ['step-1', 'step-2', 'step-letter', 'step-dinner'];
+
+      function showScreen(targetId) {
+        screens.forEach(id => {
+          const el = document.getElementById(id);
+          if (id === targetId) {
+            el.classList.remove('screen-hidden');
+            el.classList.add('screen-visible');
+          } else {
+            el.classList.remove('screen-visible');
+            el.classList.add('screen-hidden');
+          }
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Ouverture du cadeau (clic sur le cadeau SVG ou sur le bouton)
+      function handleOpenGift() {
+        playChime(['C5', 'E5', 'G5', 'C6']);
+        launchConfetti('celebration');
+        setTimeout(() => {
+          showScreen('step-2');
+        }, 280);
+      }
+
+      const giftTrigger = document.getElementById('gift-box-trigger');
+      giftTrigger.addEventListener('click', handleOpenGift);
+      giftTrigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleOpenGift();
+        }
+      });
+      document.getElementById('btn-open-gift').addEventListener('click', handleOpenGift);
+
+      // Choix Case 1 : Lettre
+      document.getElementById('choice-letter').addEventListener('click', () => {
+        playChime(['E5', 'G5', 'B5']);
+        showScreen('step-letter');
+      });
+
+      // Choix Case 2 : Restaurant
+      document.getElementById('choice-dinner').addEventListener('click', () => {
+        playChime(['F5', 'A5', 'C6']);
+        showScreen('step-dinner');
+      });
+
+      // Bouton retour au chat
+      document.getElementById('btn-back-to-cat').addEventListener('click', () => {
+        showScreen('step-1');
+      });
+
+      // Boutons de navigation génériques
+      document.querySelectorAll('[data-goto]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          playChime(['G5', 'B5']);
+          showScreen(btn.getAttribute('data-goto'));
+        });
+      });
+
+      // Bouton d'acceptation de l'invitation au restaurant
+      document.getElementById('btn-accept-dinner').addEventListener('click', () => {
+        playChime(['C5', 'E5', 'G5', 'B5', 'C6']);
+        launchConfetti('hearts');
+        document.getElementById('rsvp-action-zone').classList.add('hidden');
+        document.getElementById('rsvp-confirmed-box').classList.remove('hidden');
+      });
+
+      // --- 6. MODALE DE PERSONNALISATION & PARTAGE DE LIEN ---
+      const modal = document.getElementById('customize-modal');
+      const inputRecipient = document.getElementById('input-recipient');
+      const inputSender = document.getElementById('input-sender');
+      const inputLetter = document.getElementById('input-letter');
+      const inputPlace = document.getElementById('input-place');
+      const inputDate = document.getElementById('input-date');
+      const inputDress = document.getElementById('input-dress');
+      const copyFeedback = document.getElementById('copy-feedback');
+
+      document.getElementById('btn-open-customize').addEventListener('click', () => {
+        inputRecipient.value = currentData.recipient;
+        inputSender.value = currentData.sender;
+        inputLetter.value = currentData.letter;
+        inputPlace.value = currentData.place;
+        inputDate.value = currentData.date;
+        inputDress.value = currentData.dress;
+        copyFeedback.classList.add('hidden');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      });
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      document.getElementById('btn-close-customize').addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      function syncDataFromInputs() {
+        currentData.recipient = inputRecipient.value.trim() || defaultData.recipient;
+        currentData.sender = inputSender.value.trim() || defaultData.sender;
+        currentData.letter = inputLetter.value.trim() || defaultData.letter;
+        currentData.place = inputPlace.value.trim() || defaultData.place;
+        currentData.date = inputDate.value.trim() || defaultData.date;
+        currentData.dress = inputDress.value.trim() || defaultData.dress;
+        renderData();
+      }
+
+      document.getElementById('btn-apply-changes').addEventListener('click', () => {
+        syncDataFromInputs();
+        closeModal();
+      });
+
+      document.getElementById('btn-copy-share-link').addEventListener('click', () => {
+        syncDataFromInputs();
+        const shareUrl = new URL(window.location.href.split('?')[0]);
+        shareUrl.searchParams.set('to', currentData.recipient);
+        shareUrl.searchParams.set('from', currentData.sender);
+        shareUrl.searchParams.set('msg', currentData.letter);
+        shareUrl.searchParams.set('place', currentData.place);
+        shareUrl.searchParams.set('date', currentData.date);
+        shareUrl.searchParams.set('dress', currentData.dress);
+
+        // Copie compatible avec tous les navigateurs et environnements iFrame
+        const tempInput = document.createElement('textarea');
+        tempInput.value = shareUrl.toString();
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+
+        copyFeedback.classList.remove('hidden');
+        playChime(['E5', 'B5']);
+      });
+    });
+  </script>
+</body>
 </html>
