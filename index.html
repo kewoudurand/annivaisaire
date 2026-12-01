@@ -205,7 +205,12 @@
       width: 100%;
       height: 100%;
       pointer-events: none;
-      z-index: 50;
+      z-index: 60;
+    }
+
+    /* Transition fluide du bouton Non qui s'échappe */
+    #btn-love-no {
+      transition: left 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), top 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.25s ease;
     }
   </style>
 </head>
@@ -521,7 +526,7 @@
           class="px-5 py-2.5 rounded-full bg-white/90 border border-rose-200 text-rose-700 text-sm font-semibold shadow-sm hover:bg-white transition active:scale-95">
           ← Retour aux deux surprises
         </button>
-        <button type="button" data-goto="step-dinner"
+        <button id="btn-from-letter-to-dinner" type="button"
           class="px-5 py-2.5 rounded-full bg-gradient-to-r from-amber-500 to-orange-500 text-white text-sm font-semibold shadow-md hover:from-amber-600 hover:to-orange-600 transition active:scale-95">
           Voir la 2ᵉ surprise 🍽️✨
         </button>
@@ -615,6 +620,40 @@
 
 
   <!-- ========================================================= -->
+  <!-- MODALE QUESTION PIÈGE : "TU M'AIMES ?" AVANT LA SURPRISE  -->
+  <!-- ========================================================= -->
+  <div id="love-question-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-rose-950/45 backdrop-blur-sm p-4">
+    <div class="bg-white/95 rounded-3xl max-w-md w-full p-7 shadow-2xl border-2 border-rose-200 text-center relative">
+      <div class="text-5xl mb-3 animate-bounce">🥺💖</div>
+      <h3 class="font-handwriting text-4xl text-rose-600 font-bold">
+        Petite question avant…
+      </h3>
+      <p class="text-base sm:text-lg font-bold text-rose-950 mt-2">
+        Tu m’aimes ? 💕
+      </p>
+      <p id="love-question-hint" class="text-xs sm:text-sm text-rose-600/85 mt-1.5 min-h-[1.25rem] font-medium">
+        Réponds sincèrement pour débloquer ta surprise gourmande…
+      </p>
+
+      <!-- Zone des boutons Oui / Non -->
+      <div class="mt-6 flex items-center justify-center gap-4 relative min-h-[54px]">
+        <!-- Bouton OUI (toujours au premier plan z-20) -->
+        <button id="btn-love-yes" type="button"
+          class="relative z-20 px-8 py-3 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 text-white font-bold text-base shadow-lg shadow-rose-300/60 hover:from-rose-600 hover:to-pink-600 hover:scale-105 active:scale-95 transition-all">
+          Oui 💖
+        </button>
+
+        <!-- Bouton NON (change 3 fois de position sur la page, puis se cache derrière OUI au 4e clic) -->
+        <button id="btn-love-no" type="button"
+          class="relative z-10 px-8 py-3 rounded-full bg-gray-100 border border-gray-300 text-gray-600 font-bold text-base shadow-md hover:bg-gray-200">
+          Non 🙈
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ========================================================= -->
   <!-- MODALE DE PERSONNALISATION (POUR ADAPTER LE TEXTE & LIEN) -->
   <!-- ========================================================= -->
   <div id="customize-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-rose-950/40 backdrop-blur-sm p-4">
@@ -697,7 +736,6 @@
         dress: 'Toi, tout simplement magnifique ✨'
       };
 
-      // Lecture éventuelle des paramètres personnalisés passés dans l'URL
       const urlParams = new URLSearchParams(window.location.search);
       const currentData = {
         recipient: urlParams.get('to') || defaultData.recipient,
@@ -716,7 +754,6 @@
         document.getElementById('display-resto-date').textContent = currentData.date;
         document.getElementById('display-resto-dress').textContent = currentData.dress;
 
-        // Formatage des paragraphes de la lettre en toute sécurité
         const letterContainer = document.getElementById('display-letter-body');
         letterContainer.innerHTML = '';
         const paragraphs = currentData.letter.split(/\n+/).filter(p => p.trim() !== '');
@@ -729,7 +766,7 @@
 
       renderData();
 
-      // --- 1B. COMPTEUR DE VISITES ANONYME (SANS DONNÉES PERSONNELLES) ---
+      // --- 1B. COMPTEUR DE VISITES ANONYME ---
       const visitCountEl = document.getElementById('visit-count-value');
       const counterKey = 'anniv_surprise_link_visits_v1';
       const localStorageKey = 'anniv_surprise_local_visits_v1';
@@ -750,9 +787,7 @@
             method: 'GET',
             cache: 'no-store'
           });
-          if (!response.ok) {
-            throw new Error('Réponse compteur invalide');
-          }
+          if (!response.ok) throw new Error('Réponse compteur invalide');
           const data = await response.json();
           if (typeof data.value === 'number') {
             visitCountEl.textContent = String(data.value);
@@ -760,7 +795,6 @@
             updateLocalFallbackCount();
           }
         } catch (e) {
-          // Secours local si hors ligne ou requête bloquée
           updateLocalFallbackCount();
         }
       }
@@ -809,9 +843,7 @@
           notes.forEach((note, index) => {
             synth.triggerAttackRelease(note, '8n', now + index * 0.09);
           });
-        } catch (e) {
-          // Ignorer silencieusement si le navigateur bloque l'audio
-        }
+        } catch (e) {}
       }
 
       const btnToggleSound = document.getElementById('btn-toggle-sound');
@@ -886,7 +918,7 @@
         particles.forEach(p => {
           p.x += p.vx;
           p.y += p.vy;
-          p.vy += 0.22; // gravité douce
+          p.vy += 0.22;
           p.vx *= 0.99;
           p.rotation += p.vRot;
           p.alpha -= 0.011;
@@ -931,7 +963,6 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
 
-      // Ouverture du cadeau (clic sur le cadeau SVG ou sur le bouton)
       function handleOpenGift() {
         playChime(['C5', 'E5', 'G5', 'C6']);
         launchConfetti('celebration');
@@ -956,9 +987,113 @@
         showScreen('step-letter');
       });
 
-      // Choix Case 2 : Restaurant
-      document.getElementById('choice-dinner').addEventListener('click', () => {
+      // --- 5B. QUESTION PIÈGE "TU M'AIMES ?" AVANT LA SURPRISE GOURMANDE ---
+      const loveModal = document.getElementById('love-question-modal');
+      const btnLoveYes = document.getElementById('btn-love-yes');
+      const btnLoveNo = document.getElementById('btn-love-no');
+      const loveHint = document.getElementById('love-question-hint');
+      let noClickCount = 0;
+
+      const tauntingMessages = [
+        "Oups, le bouton a glissé ! Tu voulais sûrement cliquer sur Oui ? 😜",
+        "Raté encore ! Essaie plutôt le bouton rose juste à côté… 💕",
+        "Dernière chance avant que je m'en occupe moi-même ! 😉",
+        "Voilà ! Il ne reste plus que le bon choix maintenant 💖✨"
+      ];
+
+      function openLoveQuestion() {
+        noClickCount = 0;
+        loveHint.textContent = "Réponds sincèrement pour débloquer ta surprise gourmande…";
+
+        // Réinitialisation complète du bouton "Non"
+        btnLoveNo.style.position = 'relative';
+        btnLoveNo.style.left = 'auto';
+        btnLoveNo.style.top = 'auto';
+        btnLoveNo.style.zIndex = '10';
+        btnLoveNo.style.pointerEvents = 'auto';
+        btnLoveNo.style.opacity = '1';
+        btnLoveNo.style.transform = 'scale(1)';
+
+        // Réinitialisation du bouton "Oui"
+        btnLoveYes.style.zIndex = '20';
+        btnLoveYes.style.transform = 'scale(1)';
+
+        playChime(['E5', 'G5']);
+        loveModal.classList.remove('hidden');
+        loveModal.classList.add('flex');
+      }
+
+      // Déclenchement de la question piège quand on clique sur "Une surprise gourmande"
+      document.getElementById('choice-dinner').addEventListener('click', openLoveQuestion);
+      document.getElementById('btn-from-letter-to-dinner').addEventListener('click', openLoveQuestion);
+
+      // Gestion des clics sur "Non" : 3 déplacements sur la page, puis 4e fois derrière "Oui"
+      btnLoveNo.addEventListener('click', (e) => {
+        e.preventDefault();
+        noClickCount++;
+        playChime(['D4', 'C4']);
+
+        if (noClickCount <= 3) {
+          // Change de position sur la page (viewport) 3 fois
+          const rect = btnLoveNo.getBoundingClientRect();
+          const yesRect = btnLoveYes.getBoundingClientRect();
+          const padding = 20;
+          const maxX = Math.max(padding, window.innerWidth - rect.width - padding);
+          const maxY = Math.max(padding, window.innerHeight - rect.height - padding);
+
+          let randomX, randomY;
+          let tries = 0;
+          do {
+            randomX = padding + Math.random() * (maxX - padding);
+            randomY = padding + Math.random() * (maxY - padding);
+            tries++;
+          } while (
+            tries < 15 &&
+            Math.abs(randomX - yesRect.left) < 130 &&
+            Math.abs(randomY - yesRect.top) < 80
+          );
+
+          btnLoveNo.style.position = 'fixed';
+          btnLoveNo.style.left = `${randomX}px`;
+          btnLoveNo.style.top = `${randomY}px`;
+          btnLoveNo.style.zIndex = '60';
+          loveHint.textContent = tauntingMessages[noClickCount - 1];
+        } else {
+          // 4ème fois : se positionne exactement derrière le bouton "Oui" et devient incliquable
+          const yesRect = btnLoveYes.getBoundingClientRect();
+          const noRect = btnLoveNo.getBoundingClientRect();
+
+          const centerX = yesRect.left + (yesRect.width - noRect.width) / 2;
+          const centerY = yesRect.top + (yesRect.height - noRect.height) / 2;
+
+          btnLoveNo.style.position = 'fixed';
+          btnLoveNo.style.left = `${centerX}px`;
+          btnLoveNo.style.top = `${centerY}px`;
+          btnLoveNo.style.zIndex = '15'; // Derrière le bouton "Oui" qui est à z-20 (dans la modale z-50)
+          btnLoveNo.style.pointerEvents = 'none'; // Ne laisse plus la possibilité de cliquer sur "Non"
+          btnLoveNo.style.transform = 'scale(0.85)';
+
+          // S'assurer que le bouton "Oui" est bien au-dessus de tout
+          btnLoveYes.style.position = 'relative';
+          btnLoveYes.style.zIndex = '70';
+          btnLoveYes.style.transform = 'scale(1.08)';
+
+          loveHint.textContent = tauntingMessages[3];
+        }
+      });
+
+      // Clic sur "Oui" : ferme la question et ouvre enfin la surprise gourmande !
+      btnLoveYes.addEventListener('click', () => {
+        // Remettre le bouton Non dans son conteneur avant de fermer la modale
+        btnLoveNo.style.position = 'relative';
+        btnLoveNo.style.left = 'auto';
+        btnLoveNo.style.top = 'auto';
+
+        loveModal.classList.add('hidden');
+        loveModal.classList.remove('flex');
+
         playChime(['F5', 'A5', 'C6']);
+        launchConfetti('hearts');
         showScreen('step-dinner');
       });
 
@@ -1025,11 +1160,6 @@
         renderData();
       }
 
-      document.getElementById('btn-apply-changes').addEventListener('click', () => {
-        syncDataFromInputs();
-        closeModal();
-      });
-
       document.getElementById('btn-copy-share-link').addEventListener('click', () => {
         syncDataFromInputs();
         const shareUrl = new URL(window.location.href.split('?')[0]);
@@ -1040,7 +1170,6 @@
         shareUrl.searchParams.set('date', currentData.date);
         shareUrl.searchParams.set('dress', currentData.dress);
 
-        // Copie compatible avec tous les navigateurs et environnements iFrame
         const tempInput = document.createElement('textarea');
         tempInput.value = shareUrl.toString();
         document.body.appendChild(tempInput);
